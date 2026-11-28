@@ -109,13 +109,17 @@ function getWebviewContent(unicode, panel) {
 					body {
 						height: 100vh;
 						width: 100vw;
+						overflow: hidden;
+						marign: 0px;
+						padding: 0px;
+						border: 0px;
 					}
 					.tab-button {
 						font-size: 24px; 
 						padding: 16px; 
 						cursor: pointer;
 						background: none;
-						border: 0;
+						border: 0px;
 					}
 					.tab-select {
 						background-color: rgba(0, 0, 0, 0.5);
